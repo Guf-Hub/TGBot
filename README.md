@@ -391,6 +391,6 @@ Once added, you can use JSDoc to refine variable types, which opens up possibili
 
 ## Copyright & License
 
-[MIT License](src/LICENSE)
+[MIT License](LICENSE)
 
 Copyright (©) 2022 by [Mikhail Nosaev](https://github.com/Guf-Hub)
